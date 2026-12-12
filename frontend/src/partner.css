@@ -1,0 +1,112 @@
+.login-mode-toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 18px 0;
+}
+
+.login-mode-toggle button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 1px solid #dfe6eb;
+  border-radius: 7px;
+  padding: 10px 8px;
+  background: #fff;
+  color: #526477;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.login-mode-toggle button.active {
+  border-color: #8db4ed;
+  background: #edf5ff;
+  color: #2057a5;
+}
+
+.partner-page .eyebrow {
+  color: #2563eb;
+}
+
+.partner-page .panel {
+  border-color: #dce8f8;
+  box-shadow: 0 8px 26px #1d4e8910;
+}
+
+.partner-page .tracking-id {
+  color: #2563eb;
+}
+
+.partner-page .small-primary {
+  background: #2563eb;
+}
+
+.status-location-field {
+  display: flex;
+  min-width: 190px;
+  flex-direction: column;
+  gap: 4px;
+  color: #526477;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.status-location-input {
+  width: 190px;
+  border: 1px solid #dfe6eb;
+  border-radius: 6px;
+  padding: 7px;
+  color: #263b4c;
+  font-size: 11px;
+}
+
+.status-location-input:focus {
+  border-color: #3b79d8;
+  outline: 2px solid #3b79d820;
+}
+
+.partner-welcome {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+  padding: 18px 20px;
+  border: 1px solid #d9e7fa;
+  border-radius: 12px;
+  background: linear-gradient(110deg, #fff, #eff6ff);
+}
+
+.partner-welcome-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  place-items: center;
+  border-radius: 11px;
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.partner-welcome b,
+.partner-welcome span {
+  display: block;
+}
+
+.partner-welcome b {
+  margin-bottom: 4px;
+  color: #183b68;
+  font-size: 13px;
+}
+
+.partner-welcome span {
+  color: #64788f;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+@media(max-width:700px) {
+  .login-mode-toggle {
+    grid-template-columns: 1fr;
+  }
+}
